@@ -1,0 +1,17 @@
+{
+  "name": "Lord Krishna Convent School Official App",
+  "short_name": "LKCS School",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b183d",
+  "theme_color": "#0b183d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "lkcs_official_logo.png",
+      "sizes": "343x307",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
